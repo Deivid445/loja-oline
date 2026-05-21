@@ -1,0 +1,101 @@
+/* Reset básico para limpar as margens padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    padding-bottom: 50px;
+}
+
+/* Estilização do Topo (Header) */
+header {
+    background-color: #1a1a2e;
+    color: #fff;
+    text-align: center;
+    padding: 30px 20px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+}
+
+/* Container Principal dos Produtos (Grid) */
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Estilização de cada Card de Produto */
+.card {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    padding: 25px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center; /* Garante que o conteúdo fique centralizado */
+}
+
+/* Efeito de hover no card */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* O CORAÇÃO DA MUDANÇA: Controlando o tamanho das imagens */
+.card img {
+    max-width: 100%;       /* Impede a imagem de estourar a largura do card */
+    height: 150px;         /* Define uma altura fixa menor para todas as imagens */
+    object-fit: contain;   /* Redimensiona a imagem sem distorcer ou cortar */
+    margin: 15px 0;
+    mix-blend-mode: multiply; /* Remove fundos brancos se a imagem tiver fundo transparente/claro */
+}
+
+/* Título do Produto */
+.card h2 {
+    font-size: 1.3rem;
+    color: #222;
+    margin-bottom: 5px;
+}
+
+/* Preço do Produto */
+.card p {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #e94560;
+    margin-bottom: 20px;
+}
+
+/* Botão Comprar */
+.card button {
+    background-color: #0f3460;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    width: 100%;
+}
+
+/* Efeito de hover no botão */
+.card button:hover {
+    background-color: #e94560;
+}
